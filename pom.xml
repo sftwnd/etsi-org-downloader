@@ -45,7 +45,7 @@
         <slf4j.version>2.0.20</slf4j.version>
         <spotbugs-annotations.version>4.10.5</spotbugs-annotations.version>
         <!-- JUnit 6 requires Java 17 -->
-        <junit.version>5.14.4</junit.version>
+        <junit.version>5.14.5</junit.version>
         <!-- Mockito 5 is built for Java 11 -->
         <mockito.version>5.24.0</mockito.version>
         <maven-assembly-plugin.version>3.8.0</maven-assembly-plugin.version>
