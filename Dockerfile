@@ -4,7 +4,7 @@
 # unzip is required: without it mvnw takes the tar.gz distribution, which does not match the checksum.
 # The jar is packaged without the tests: they run in continuous integration (.github/workflows/build.yml).
 # The base images are pinned by the digests of their multi-platform indexes; Dependabot updates them
-FROM eclipse-temurin:11-jdk@sha256:9d369f804a33762f34b24cd9d1b9722fd810c16001da58bd63d0919f19a712c3 AS build
+FROM eclipse-temurin:11-jdk@sha256:a03ee444ecf147b139b84f7b920ce004a4197a3fae368c7a9ddf01e76e0ed339 AS build
 RUN apt-get update \
  && apt-get install -y --no-install-recommends unzip \
  && rm -rf /var/lib/apt/lists/*
